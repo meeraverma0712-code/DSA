@@ -6,7 +6,7 @@ int factorial(int n){
   for( int i=1;i<=n;i++){
     fact*= i; 
   }
- cout<< "factorial ="<< fact << endl ;
+return fact;
 }
 //binomial function
  
@@ -15,11 +15,11 @@ int binCoeff(int n , int r){
     int val2=factorial(r);
       int val3=factorial(n-r);
 
-      int result = val1/(val2*val3);
+      int result = val1/(val2 * val3);
       return result;
 }
 int main(){
- cout<< binCoeff(3,2)<<endl;
+ cout<< binCoeff(4,2)<<endl;
 
     return 0;
 } 
